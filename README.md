@@ -17,7 +17,7 @@
 
 ---
 
-## 👋 About Me
+##  About Me
 
 I'm a **final-year Computer Science student** focused on **AI engineering, workflow automation, backend development, and DevOps**.
 
