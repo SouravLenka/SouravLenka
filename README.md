@@ -87,15 +87,20 @@ I believe the best way to learn engineering is to build, experiment, test, and i
 
 ##  Experience & Highlights
 
-**NSPCL — Rourkela**  
-Worked with the **DDCMIS fire-safety monitoring system**, gaining exposure to automation and monitoring in an industrial environment.
+**NSPCL | Control & Instrumentation Intern | Jun 2025 to Jul 2025**  
+Gained practical exposure to industrial control and monitoring systems, including the **DDCMIS fire safety monitoring system**.
 
-**IBM AI for Sustainability Virtual Internship**  
-Built an AI-based assistant focused on making sustainability information more accessible and actionable.
+**IBM SkillsBuild and 1M1B | AI for Sustainability Virtual Internship**  
+Built a **Python and Streamlit based RAG assistant** that helps users retrieve and understand sustainability information from documents.
 
-**National Hackathon — IIT Hyderabad & Vivriti Capital**  
-Worked on an **AI-powered credit-risk solution** addressing a real-world business problem.
+**Google AI ML Virtual Internship | AICTE and EduSkills**  
+Completed a **10 week virtual internship** focused on AI and machine learning concepts, Python, and model development.
 
+**National AI and ML Hackathon | IIT Hyderabad and Vivriti Capital**  
+Contributed to **Credasys**, an intelligent corporate credit risk evaluation system designed to support business credit analysis.
+
+**KodeKloud | RAG Crash Course | Feb 2026**  
+Completed practical learning on retrieval augmented generation and the foundations of building document based question answering systems.
 ---
 
 ##  Currently Learning
