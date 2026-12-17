@@ -87,20 +87,13 @@ I believe the best way to learn engineering is to build, experiment, test, and i
 
 ##  Experience & Highlights
 
-**NSPCL | Control & Instrumentation Intern | Jun 2025 to Jul 2025**  
-Gained practical exposure to industrial control and monitoring systems, including the **DDCMIS fire safety monitoring system**.
-
-**IBM SkillsBuild and 1M1B | AI for Sustainability Virtual Internship**  
-Built a **Python and Streamlit based RAG assistant** that helps users retrieve and understand sustainability information from documents.
-
-**Google AI ML Virtual Internship | AICTE and EduSkills**  
-Completed a **10 week virtual internship** focused on AI and machine learning concepts, Python, and model development.
-
-**National AI and ML Hackathon | IIT Hyderabad and Vivriti Capital**  
-Contributed to **Credasys**, an intelligent corporate credit risk evaluation system designed to support business credit analysis.
-
-**KodeKloud | RAG Crash Course | Feb 2026**  
-Completed practical learning on retrieval augmented generation and the foundations of building document based question answering systems.
+| Experience | Highlights |
+|:---|:---|
+| **NSPCL**  <br>Control and Instrumentation Intern  <br>Jun 2025 to Jul 2025 | Gained practical exposure to industrial control and monitoring systems, including the **DDCMIS fire safety monitoring system**. |
+| **IBM SkillsBuild and 1M1B**  <br>AI for Sustainability Virtual Internship | Built a **Python and Streamlit based RAG assistant** to retrieve and understand sustainability information from documents. |
+| **Google AI ML Virtual Internship**  <br>AICTE and EduSkills | Completed a **10 week virtual internship** focused on AI and machine learning concepts, Python, and model development. |
+| **National AI and ML Hackathon**  <br>IIT Hyderabad and Vivriti Capital | Contributed to **Credasys**, a corporate credit risk evaluation system designed to support business credit analysis. |
+| **KodeKloud**  <br>RAG Crash Course  <br>Feb 2026 | Completed practical learning in retrieval augmented generation and document based question answering systems. |
 ---
 
 ##  Currently Learning
