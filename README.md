@@ -29,21 +29,21 @@ I don't just want to build AI that can answer questions — I want to build syst
 
 ---
 
-## 🧠 What I Build
+##  What I Build
 
 | Area | Focus |
 |:---|:---|
-| 🤖 **AI Engineering** | RAG systems, LLM applications, AI assistants, document intelligence |
-| ⚙️ **Automation** | Workflow automation, APIs, integrations, triggers, repeatable processes |
-| 🔧 **Backend Engineering** | Python, FastAPI, APIs, databases, application architecture |
-| 👁️ **Computer Vision** | OpenCV, MediaPipe, image processing, ML-based recognition |
-| ☁️ **DevOps & Systems** | Linux, Git, deployment, CI/CD fundamentals, system design |
-| 🌐 **Full-Stack Development** | React, Next.js, frontend interfaces, backend integration |
+|  **AI Engineering** | RAG systems, LLM applications, AI assistants, document intelligence |
+|  **Automation** | Workflow automation, APIs, integrations, triggers, repeatable processes |
+|  **Backend Engineering** | Python, FastAPI, APIs, databases, application architecture |
+|  **Computer Vision** | OpenCV, MediaPipe, image processing, ML-based recognition |
+|  **DevOps & Systems** | Linux, Git, deployment, CI/CD fundamentals, system design |
+|  **Full-Stack Development** | React, Next.js, frontend interfaces, backend integration |
 
 ---
 
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Languages
 
@@ -75,7 +75,7 @@ I don't just want to build AI that can answer questions — I want to build syst
 
 ---
 
-## 💼 Experience & Highlights
+##  Experience & Highlights
 
 **NSPCL — Rourkela**  
 Worked with the **DDCMIS fire-safety monitoring system**, gaining exposure to automation and monitoring in an industrial environment.
@@ -88,7 +88,7 @@ Worked on an **AI-powered credit-risk solution** addressing a real-world busines
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 ```text
 AI Engineering        ███████████████████░░   RAG · LLMs · AI systems
@@ -102,7 +102,7 @@ I'm currently going deeper into **automation engineering, APIs, DevOps, system d
 
 ---
 
-## 🎯 What I'm Looking For
+##  What I'm Looking For
 
 I'm interested in opportunities where I can work on **AI engineering, automation, backend systems, or developer-focused engineering problems** and continue growing into an engineer who can build reliable systems end-to-end.
 
