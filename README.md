@@ -21,7 +21,7 @@
 
 Hey, I'm **Sourav** — a Computer Science student who loves turning curious ideas into useful software.
 
-I'm especially interested in the space where **AI, automation, and backend engineering** meet. I enjoy building systems that do more than respond to prompts: from experimenting with **local LLMs and RAG**, to connecting tools and APIs, to creating workflows that take care of repetitive work.
+I'm especially interested in the space where **AI, automation, and backend engineering** meet. I enjoy building systems that do more than respond to prompts — including **AI agents that can reason through tasks, interact with tools, and carry out multi-step workflows**. I'm exploring this through agent development while also experimenting with **local LLMs, RAG, APIs, and workflow automation**.
 
 My approach is simple: understand the problem, build something practical, test it, and keep improving it. I'm always exploring new technologies, learning by building, and looking for meaningful problems worth solving.
 
