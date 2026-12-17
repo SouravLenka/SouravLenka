@@ -19,13 +19,13 @@
 
 ##  About Me
 
-Hey, I'm **Sourav** — a Computer Science student who loves turning curious ideas into useful software.
+Hey, I'm **Sourav**, a Computer Science student who enjoys turning ideas into useful software and solving problems through engineering.
 
-I'm especially interested in the space where **AI, automation, and backend engineering** meet. I enjoy building systems that do more than respond to prompts — including **AI agents that can reason through tasks, interact with tools, and carry out multi-step workflows**. I'm exploring this through agent development while also experimenting with **local LLMs, RAG, APIs, and workflow automation**.
+I'm passionate about **AI engineering, AI agent development, automation, and backend systems**. I enjoy building systems that go beyond answering questions, especially agents that can understand a task, use tools, make decisions, and complete multi step workflows. I'm currently exploring this through projects like **BugScout**, while working with **local LLMs, RAG, APIs, and workflow automation**.
 
-My approach is simple: understand the problem, build something practical, test it, and keep improving it. I'm always exploring new technologies, learning by building, and looking for meaningful problems worth solving.
+I believe the best way to learn engineering is to build, experiment, test, and improve. I like understanding how things work under the hood and turning what I learn into practical projects.
 
-> **Curiosity sparks the idea. Engineering makes it work.**
+> **Curiosity starts the journey. Building turns ideas into reality.**
 
 ---
 
