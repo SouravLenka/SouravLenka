@@ -60,8 +60,9 @@ I believe the best way to learn engineering is to build, experiment, test, and i
 ![FAISS](https://img.shields.io/badge/FAISS-111827?style=for-the-badge&logo=meta&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-111827?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 
-### Machine Learning & Computer Vision
+### Machine Learning, Data & Computer Vision
 
+![Pandas](https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas&logoColor=150458)
 ![OpenCV](https://img.shields.io/badge/OpenCV-111827?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-111827?style=for-the-badge&logo=google&logoColor=4285F4)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--learn-111827?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
