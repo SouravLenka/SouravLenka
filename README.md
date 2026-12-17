@@ -105,7 +105,7 @@ DevOps                 ██████████████░░░░░
 System Design          ████████████░░░░░░░░░   scalable and reliable systems
 ```
 
-I'm currently going deeper into **automation engineering, APIs, DevOps, system design, and AI-powered workflows**.
+I'm continuously strengthening my skills in **workflow automation, API development, and system design** while building practical AI solutions.
 
 ---
 
