@@ -19,13 +19,13 @@
 
 ##  About Me
 
-I'm a **final-year Computer Science student** focused on **AI engineering, workflow automation, backend development, and DevOps**.
+Hey, I'm **Sourav** — a Computer Science student who loves turning curious ideas into useful software.
 
-I enjoy taking a problem that is repetitive, manual, or difficult to scale and turning it into a system that can do the work more reliably. My interests sit at the intersection of **AI, automation, APIs, data, and software engineering**.
+I'm especially interested in the space where **AI, automation, and backend engineering** meet. I enjoy building systems that do more than respond to prompts: from experimenting with **local LLMs and RAG**, to connecting tools and APIs, to creating workflows that take care of repetitive work.
 
-I don't just want to build AI that can answer questions — I want to build systems where AI can **understand context, work with real data, connect to tools, and become part of an actual workflow**.
+My approach is simple: understand the problem, build something practical, test it, and keep improving it. I'm always exploring new technologies, learning by building, and looking for meaningful problems worth solving.
 
-> **Understand the work → automate what repeats → add AI where judgment helps.**
+> **Curiosity sparks the idea. Engineering makes it work.**
 
 ---
 
