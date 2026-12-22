@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="124" viewBox="0 0 760 124">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17191d"/>
+      <stop offset="1" stop-color="#292d33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3b30"/>
+      <stop offset="1" stop-color="#ff8a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="124" rx="13" fill="url(#bg)"/>
+  <path d="M0 0h10v124H0z" fill="url(#accent)"/>
+  <path d="M28 92h704" stroke="#ffffff" stroke-opacity=".10"/>
+  <g transform="translate(34 27)" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 43l8-22c2-6 7-10 14-10h39c7 0 12 3 16 9l13 23"/>
+    <path d="M4 43h90v19H4z"/>
+    <path d="M20 43l8-21h39l13 21"/>
+    <circle cx="23" cy="63" r="8" fill="#17191d"/>
+    <circle cx="76" cy="63" r="8" fill="#17191d"/>
+    <path d="M40 31h22"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="158" y="48" fill="#f5f5f5" font-size="25" font-weight="800" letter-spacing="2.2">THE DRIVER'S GARAGE</text>
+    <text x="159" y="76" fill="#b8bec7" font-size="13" font-weight="600" letter-spacing="2">MACHINES · BUILDS · AUTOMOTIVE PASSION</text>
+    <text x="159" y="104" fill="#ff6848" font-size="11" font-weight="700" letter-spacing="1.8">TAKE A LOOK AROUND</text>
+  </g>
+  <g transform="translate(674 62)" fill="none" stroke="#ff6848" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle r="22" stroke-opacity=".45"/>
+    <path d="M-8 0h16M2-7l7 7-7 7"/>
+  </g>
+</svg>
