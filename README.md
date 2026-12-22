@@ -13,7 +13,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-soradev-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://soradev.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sourav%20Lenka-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/souravlenkaaa)
 
-Also into cars? Here's my [automotive portfolio](https://soradevbmw.vercel.app/).
+Also into cars? [![Automotive Portfolio](https://img.shields.io/badge/Explore_my_automotive_portfolio-↗-252a34?style=flat-square&labelColor=171b22&color=343b46)](https://soradevbmw.vercel.app/)
 
 </div>
 
