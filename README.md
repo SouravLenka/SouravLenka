@@ -13,7 +13,11 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-soradev-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://soradev.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sourav%20Lenka-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/souravlenkaaa)
 
-[![The Driver’s Garage](https://raw.githubusercontent.com/SouravLenka/SouravLenka/main/assets/car-enthusiast-portfolio.svg)](https://soradevbmw.vercel.app/)
+### 🏁 Beyond code, I'm passionate about cars.
+
+I built a space for my automotive side too. Explore **The Driver's Garage**, a car enthusiast portfolio featuring my love for iconic machines and automotive design.
+
+[**Explore the garage →**](https://soradevbmw.vercel.app/)
 
 </div>
 
